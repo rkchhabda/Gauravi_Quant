@@ -1,0 +1,376 @@
+{
+  "generated_at": "2026-12-07T14:00:53.641169",
+  "as_of": "2026-12-07",
+  "model": "blend(mom_12_1 rank + reversal rank), v1",
+  "universe_size": 99,
+  "fii_dii": {
+    "source": "csv",
+    "date": "2026-08-22",
+    "fii_net_cr": -1247.5,
+    "dii_net_cr": 2891.2
+  },
+  "top": [
+    {
+      "rank": 1,
+      "symbol": "ADANIGREEN",
+      "close": 1205.0,
+      "mom_12_1_pct": 34.6,
+      "ret20_pct": -14.8,
+      "score": 0.975,
+      "earnings_soon": false
+    },
+    {
+      "rank": 2,
+      "symbol": "ADANIENT",
+      "close": 2613.9,
+      "mom_12_1_pct": 20.2,
+      "ret20_pct": -4.4,
+      "score": 0.874,
+      "earnings_soon": false
+    },
+    {
+      "rank": 3,
+      "symbol": "TATASTEEL",
+      "close": 162.5,
+      "mom_12_1_pct": 9.2,
+      "ret20_pct": -10.7,
+      "score": 0.874,
+      "earnings_soon": false
+    },
+    {
+      "rank": 4,
+      "symbol": "PAYTM",
+      "close": 1735.0,
+      "mom_12_1_pct": 34.0,
+      "ret20_pct": -2.6,
+      "score": 0.874,
+      "earnings_soon": false
+    },
+    {
+      "rank": 5,
+      "symbol": "TITAN",
+      "close": 4668.4,
+      "mom_12_1_pct": 22.2,
+      "ret20_pct": -3.4,
+      "score": 0.869,
+      "earnings_soon": false
+    },
+    {
+      "rank": 6,
+      "symbol": "GRASIM",
+      "close": 3075.0,
+      "mom_12_1_pct": 14.9,
+      "ret20_pct": -4.7,
+      "score": 0.854,
+      "earnings_soon": false
+    },
+    {
+      "rank": 7,
+      "symbol": "HINDALCO",
+      "close": 925.9,
+      "mom_12_1_pct": 16.5,
+      "ret20_pct": -1.3,
+      "score": 0.798,
+      "earnings_soon": false
+    },
+    {
+      "rank": 8,
+      "symbol": "BALRAMCHIN",
+      "close": 690.5,
+      "mom_12_1_pct": 49.9,
+      "ret20_pct": 2.4,
+      "score": 0.788,
+      "earnings_soon": false
+    },
+    {
+      "rank": 9,
+      "symbol": "JSWSTEEL",
+      "close": 1346.9,
+      "mom_12_1_pct": 16.4,
+      "ret20_pct": -0.6,
+      "score": 0.773,
+      "earnings_soon": false
+    },
+    {
+      "rank": 10,
+      "symbol": "ADANIPORTS",
+      "close": 1922.5,
+      "mom_12_1_pct": 27.1,
+      "ret20_pct": 2.0,
+      "score": 0.768,
+      "earnings_soon": false
+    },
+    {
+      "rank": 11,
+      "symbol": "ASTRAL",
+      "close": 1227.2,
+      "mom_12_1_pct": -3.1,
+      "ret20_pct": -11.5,
+      "score": 0.768,
+      "earnings_soon": false
+    },
+    {
+      "rank": 12,
+      "symbol": "COALINDIA",
+      "close": 390.5,
+      "mom_12_1_pct": 12.7,
+      "ret20_pct": -1.0,
+      "score": 0.768,
+      "earnings_soon": false
+    },
+    {
+      "rank": 13,
+      "symbol": "ULTRACEMCO",
+      "close": 12070.0,
+      "mom_12_1_pct": 3.8,
+      "ret20_pct": -1.5,
+      "score": 0.747,
+      "earnings_soon": false
+    },
+    {
+      "rank": 14,
+      "symbol": "NYKAA",
+      "close": 363.0,
+      "mom_12_1_pct": 34.2,
+      "ret20_pct": 3.6,
+      "score": 0.742,
+      "earnings_soon": false
+    },
+    {
+      "rank": 15,
+      "symbol": "NMDC",
+      "close": 67.8,
+      "mom_12_1_pct": -1.6,
+      "ret20_pct": -3.7,
+      "score": 0.722,
+      "earnings_soon": false
+    },
+    {
+      "rank": 16,
+      "symbol": "PHOENIXLTD",
+      "close": 2200.0,
+      "mom_12_1_pct": 18.9,
+      "ret20_pct": 3.5,
+      "score": 0.707,
+      "earnings_soon": false
+    },
+    {
+      "rank": 17,
+      "symbol": "PAGEIND",
+      "close": 31895.0,
+      "mom_12_1_pct": -7.1,
+      "ret20_pct": -9.8,
+      "score": 0.702,
+      "earnings_soon": false
+    },
+    {
+      "rank": 18,
+      "symbol": "PIDILITIND",
+      "close": 1552.9,
+      "mom_12_1_pct": 3.3,
+      "ret20_pct": -0.0,
+      "score": 0.697,
+      "earnings_soon": false
+    },
+    {
+      "rank": 19,
+      "symbol": "TATAPOWER",
+      "close": 329.0,
+      "mom_12_1_pct": -7.6,
+      "ret20_pct": -9.8,
+      "score": 0.687,
+      "earnings_soon": false
+    },
+    {
+      "rank": 20,
+      "symbol": "BHARTIARTL",
+      "close": 2055.0,
+      "mom_12_1_pct": -1.0,
+      "ret20_pct": -0.1,
+      "score": 0.652,
+      "earnings_soon": false
+    }
+  ],
+  "bottom": [
+    {
+      "rank": 99,
+      "symbol": "POLICYBZR",
+      "close": 1209.0,
+      "mom_12_1_pct": -46.0,
+      "ret20_pct": 24.4,
+      "score": 0.02,
+      "earnings_soon": false
+    },
+    {
+      "rank": 98,
+      "symbol": "HDFCBANK",
+      "close": 869.0,
+      "mom_12_1_pct": -25.8,
+      "ret20_pct": 14.3,
+      "score": 0.091,
+      "earnings_soon": false
+    },
+    {
+      "rank": 97,
+      "symbol": "ITC",
+      "close": 304.5,
+      "mom_12_1_pct": -27.4,
+      "ret20_pct": 9.2,
+      "score": 0.116,
+      "earnings_soon": false
+    },
+    {
+      "rank": 96,
+      "symbol": "HDFCLIFE",
+      "close": 586.2,
+      "mom_12_1_pct": -31.3,
+      "ret20_pct": 7.8,
+      "score": 0.121,
+      "earnings_soon": false
+    },
+    {
+      "rank": 95,
+      "symbol": "TRENT",
+      "close": 3321.1,
+      "mom_12_1_pct": -28.2,
+      "ret20_pct": 8.7,
+      "score": 0.121,
+      "earnings_soon": false
+    },
+    {
+      "rank": 94,
+      "symbol": "HINDUNILVR",
+      "close": 2227.9,
+      "mom_12_1_pct": -18.5,
+      "ret20_pct": 13.5,
+      "score": 0.167,
+      "earnings_soon": false
+    },
+    {
+      "rank": 93,
+      "symbol": "CANBK",
+      "close": 134.0,
+      "mom_12_1_pct": -19.5,
+      "ret20_pct": 9.0,
+      "score": 0.182,
+      "earnings_soon": false
+    },
+    {
+      "rank": 92,
+      "symbol": "MARUTI",
+      "close": 13591.0,
+      "mom_12_1_pct": -23.8,
+      "ret20_pct": 7.4,
+      "score": 0.192,
+      "earnings_soon": false
+    },
+    {
+      "rank": 91,
+      "symbol": "GODREJCP",
+      "close": 925.0,
+      "mom_12_1_pct": -24.3,
+      "ret20_pct": 7.2,
+      "score": 0.192,
+      "earnings_soon": false
+    },
+    {
+      "rank": 90,
+      "symbol": "BANKBARODA",
+      "close": 292.4,
+      "mom_12_1_pct": -12.0,
+      "ret20_pct": 17.1,
+      "score": 0.207,
+      "earnings_soon": false
+    },
+    {
+      "rank": 89,
+      "symbol": "M&M",
+      "close": 3370.0,
+      "mom_12_1_pct": -18.7,
+      "ret20_pct": 7.8,
+      "score": 0.222,
+      "earnings_soon": false
+    },
+    {
+      "rank": 88,
+      "symbol": "TCS",
+      "close": 2664.6,
+      "mom_12_1_pct": -19.0,
+      "ret20_pct": 6.8,
+      "score": 0.237,
+      "earnings_soon": false
+    },
+    {
+      "rank": 87,
+      "symbol": "ESCORTS",
+      "close": 2554.3,
+      "mom_12_1_pct": -34.8,
+      "ret20_pct": 3.8,
+      "score": 0.278,
+      "earnings_soon": false
+    },
+    {
+      "rank": 86,
+      "symbol": "GHCL",
+      "close": 437.5,
+      "mom_12_1_pct": -27.1,
+      "ret20_pct": 4.2,
+      "score": 0.288,
+      "earnings_soon": false
+    },
+    {
+      "rank": 85,
+      "symbol": "AXISBANK",
+      "close": 1454.0,
+      "mom_12_1_pct": -4.2,
+      "ret20_pct": 13.6,
+      "score": 0.288,
+      "earnings_soon": false
+    },
+    {
+      "rank": 84,
+      "symbol": "LICHSGFIN",
+      "close": 612.5,
+      "mom_12_1_pct": -3.6,
+      "ret20_pct": 15.8,
+      "score": 0.288,
+      "earnings_soon": false
+    },
+    {
+      "rank": 83,
+      "symbol": "INFY",
+      "close": 1221.9,
+      "mom_12_1_pct": -24.7,
+      "ret20_pct": 4.7,
+      "score": 0.293,
+      "earnings_soon": false
+    },
+    {
+      "rank": 82,
+      "symbol": "TATAELXSI",
+      "close": 4071.0,
+      "mom_12_1_pct": -26.5,
+      "ret20_pct": 3.9,
+      "score": 0.308,
+      "earnings_soon": false
+    },
+    {
+      "rank": 81,
+      "symbol": "HAVELLS",
+      "close": 1109.8,
+      "mom_12_1_pct": -24.8,
+      "ret20_pct": 3.9,
+      "score": 0.313,
+      "earnings_soon": false
+    },
+    {
+      "rank": 80,
+      "symbol": "IDFCFIRSTB",
+      "close": 84.0,
+      "mom_12_1_pct": -6.9,
+      "ret20_pct": 7.9,
+      "score": 0.328,
+      "earnings_soon": false
+    }
+  ]
+}
